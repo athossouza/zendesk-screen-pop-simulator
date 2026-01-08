@@ -1,0 +1,65 @@
+/* Custom overrides for Top Bar App */
+body {
+  overflow-x: hidden;
+  /* Prevent horizontal scroll */
+  background-color: #f8f9f9;
+  /* Garden background color */
+  padding: 10px;
+}
+
+/* Ensure full width buttons look good */
+.c-btn--full {
+  width: 100%;
+  display: block;
+}
+
+/* Status messages */
+.u-fg-green {
+  color: #228f67;
+  font-weight: 600;
+}
+
+.u-fg-red {
+  color: #d93f4c;
+  font-weight: 600;
+}
+
+/* Spacing tweaks if utilities fail */
+.u-m-sm {
+  margin: 16px;
+}
+
+.u-mb-sm {
+  margin-bottom: 16px;
+}
+
+.u-mb-xs {
+  margin-bottom: 8px;
+}
+
+.u-my-sm {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.u-mt-sm {
+  margin-top: 16px;
+}
+
+.u-fs-lg {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.u-fs-md {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.u-fs-sm {
+  font-size: 12px;
+}
+
+.u-fs-xs {
+  font-size: 10px;
+}

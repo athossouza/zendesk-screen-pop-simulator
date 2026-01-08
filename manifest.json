@@ -1,0 +1,22 @@
+{
+  "name": "Call Screepop Simulator",
+  "author": {
+    "name": "Athos Alves De Souza",
+    "email": "athos.souza@zendesk.com"
+  },
+  "defaultLocale": "en",
+  "private": true,
+  "location": {
+    "support": {
+      "top_bar": {
+        "url": "assets/index.html",
+        "size": {
+          "width": "320px",
+          "height": "420px"
+        }
+      }
+    }
+  },
+  "version": "1.0.0",
+  "frameworkVersion": "2.0"
+}

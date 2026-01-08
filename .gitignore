@@ -1,0 +1,7 @@
+.start
+tmp/
+coverage/
+.DS_Store
+*.log
+node_modules/
+.zat

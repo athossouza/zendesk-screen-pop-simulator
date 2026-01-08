@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@zendeskgarden/css-bedrock@7.0.21/dist/index.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@zendeskgarden/css-utilities@4.3.0/dist/index.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@zendeskgarden/css-buttons@7.0.26/dist/index.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@zendeskgarden/css-forms@7.0.28/dist/index.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@zendeskgarden/css-typography@2.0.23/dist/index.min.css">
+  <script src="https://static.zdassets.com/zendesk_app_framework_sdk/2.0/zaf_sdk.min.js"></script>
+</head>
+
+<body>
+  <div class="u-m-sm">
+    <h2 class="u-fs-lg u-mb-sm">Screen Pop Simulator</h2>
+
+    <form id="screen-pop-form">
+      <!-- Agent ID -->
+      <div class="u-mb-sm">
+        <label class="c-label" for="agent-id">Target Agent ID</label>
+        <input class="c-txt__input c-txt__input--sm" id="agent-id" type="text" placeholder="Current Agent (Me)">
+        <small class="c-txt__hint">Leave empty to target yourself</small>
+        <div id="current-agent-info" class="u-fs-xs u-mt-xs u-fg-grey-600"></div>
+      </div>
+
+      <hr class="u-my-sm" />
+
+      <!-- New Ticket -->
+      <h3 class="u-fs-md u-mb-xs">Simulate New Ticket</h3>
+      <div class="u-mb-sm">
+        <label class="c-label" for="new-requester">Requester Name (Optional)</label>
+        <input class="c-txt__input c-txt__input--sm" id="new-requester" type="text" value="John Doe">
+      </div>
+      <button class="c-btn c-btn--primary c-btn--full c-btn--sm" type="button" id="btn-new-ticket">
+        Open New Ticket
+      </button>
+
+      <hr class="u-my-sm" />
+
+      <!-- Existing Ticket -->
+      <h3 class="u-fs-md u-mb-xs">Simulate Existing Ticket</h3>
+      <div class="u-mb-sm">
+        <label class="c-label" for="ticket-id">Ticket ID</label>
+        <input class="c-txt__input c-txt__input--sm" id="ticket-id" type="text" placeholder="e.g 1234">
+      </div>
+      <button class="c-btn c-btn--primary c-btn--full c-btn--sm" type="button" id="btn-existing-ticket">
+        Open Existing Ticket
+      </button>
+
+    </form>
+
+    <!-- Feedback Area -->
+    <div id="status-message" class="u-mt-sm u-fs-sm"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
