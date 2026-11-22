@@ -1,5 +1,11 @@
 # Zendesk Screen Pop Simulator
 
+## Como testar a abertura automática de tickets em uma integração CTI no Zendesk
+
+Este app para o Zendesk Support usa a API do Talk Partner Edition para simular eventos de telefonia. Você pode testar a abertura de um novo ticket com dados do solicitante ou a exibição de um ticket existente para um agente específico. Para executar o teste, você precisa de uma conta Zendesk Support com o Talk Partner Edition habilitado.
+
+[Conheça a consultoria Zendesk](https://consultor.cx/o-que-e-consultoria-zendesk)
+
 ![Zendesk Screen Pop Simulator](assets/AppScreenshot.png)
 
 A comprehensive developer tool for simulating **CTI Screen Pops** in **Zendesk Support**. This application leverages the **Zendesk Talk Partner Edition API** to allow developers and administrators to test screen pop workflows without requiring a live telephony system.
@@ -51,5 +57,3 @@ A comprehensive developer tool for simulating **CTI Screen Pops** in **Zendesk S
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
----
-*Keywords: Zendesk App, CTI, Screen Pop, Talk Partner Edition, Telephony Integration, Simulator, Developer Tool, Open Source.*
